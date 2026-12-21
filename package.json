@@ -1,0 +1,6 @@
+{
+  "name": "e-invoice-6up",
+  "private": true,
+  "scripts": { "build": "python build.py" },
+  "dependencies": { "pdfjs-dist": "3.11.174", "pdf-lib": "1.17.1" }
+}
